@@ -1,0 +1,29 @@
+# ==========================================
+# GitHub Linguist - Language Detection
+# IT4003 Web Design
+# ==========================================
+
+# Web Development Languages
+*.html linguist-detectable=true
+*.css  linguist-detectable=true
+*.js   linguist-detectable=true
+*.xml   linguist-detectable=true
+
+# Include data and configuration formats in language statistics
+*.json linguist-detectable=true
+*.sql  linguist-detectable=true
+*.yml  linguist-detectable=true
+
+# Documentation and Academic Materials
+*.md   linguist-documentation=true
+*.pdf  linguist-documentation=true
+*.doc  linguist-documentation=true
+*.docx linguist-documentation=true
+*.ppt  linguist-documentation=true
+*.pptx linguist-documentation=true
+
+# Fonts and Other Binary Assets
+*.otf  linguist-documentation=true
+*.ttf  linguist-documentation=true
+*.woff linguist-documentation=true
+*.woff2 linguist-documentation=true
